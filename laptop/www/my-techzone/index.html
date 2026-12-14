@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My TechZone | Overview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/laptop/css/customer_dashboard.css">
+  <script defer src="/assets/laptop/js/customer_dashboard.js"></script>
+</head>
+<body data-page="overview">
+  <div class="portal">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">T</div>
+        <div class="brand-text">
+          <h2>TechZone</h2>
+          <small>Customer Portal</small>
+        </div>
+      </div>
+      <p class="menu-label">Customer Menu</p>
+      <nav class="nav-links" aria-label="Customer portal navigation">
+        <a href="/my-techzone" class="nav-link active" data-nav="overview"><span class="nav-icon">⌂</span><span>Overview</span></a>
+        <a href="/my-techzone/orders" class="nav-link" data-nav="orders"><span class="nav-icon">▤</span><span>My Orders</span></a>
+        <a href="/my-techzone/laptops" class="nav-link" data-nav="laptops"><span class="nav-icon">▣</span><span>My Laptops</span></a>
+        <a href="/my-techzone/warranty" class="nav-link" data-nav="warranty"><span class="nav-icon">◈</span><span>Warranty</span></a>
+        <a href="/my-techzone/invoices" class="nav-link" data-nav="invoices"><span class="nav-icon">▧</span><span>My Invoices</span></a>
+        <a href="/my-techzone/requests" class="nav-link" data-nav="requests"><span class="nav-icon">⚙</span><span>Service Requests</span></a>
+        <a href="/my-techzone/profile" class="nav-link" data-nav="profile"><span class="nav-icon">●</span><span>My Profile</span></a>
+        <a href="/my-techzone/settings" class="nav-link" data-nav="settings"><span class="nav-icon">⚒</span><span>Settings</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <strong>TechZone</strong>
+        <span>Quality laptops. Trusted service.</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <span class="page-eyebrow">TechZone Customer Portal</span>
+          <h1 class="page-title">My Account</h1>
+          <p class="page-subtitle">Manage your purchases, warranties, invoices, and service requests in one place.</p>
+        </div>
+        <div class="user-chip" aria-label="Signed in customer">
+          <div class="avatar" id="profile-avatar">C</div>
+          <div class="user-meta">
+            <strong id="customer-name">Loading...</strong>
+            <span id="customer-email">Loading...</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero">
+        <span class="eyebrow">Customer Dashboard</span>
+        <h1>Welcome back, <span id="welcome-name">Customer</span>!</h1>
+        <p>Everything about your TechZone purchases and services, all in one place.</p>
+        <div class="hero-meta">
+          <span class="hero-pill">Secure account view</span>
+          <span class="hero-pill">Real-time purchase records</span>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="overview-title">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="overview-title">Account overview</h2>
+            <p class="section-subtitle">A quick summary of your TechZone account activity.</p>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-top">
+              <div>
+                <p class="stat-label">Total Purchases</p>
+                <div class="stat-value" id="total-purchases">0</div>
+                <p class="stat-note">Submitted invoices</p>
+              </div>
+              <div class="stat-icon blue">▧</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-top">
+              <div>
+                <p class="stat-label">Active Warranties</p>
+                <div class="stat-value" id="active-warranties">0</div>
+                <p class="stat-note">Currently protected</p>
+              </div>
+              <div class="stat-icon green">◈</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-top">
+              <div>
+                <p class="stat-label">Expired Warranties</p>
+                <div class="stat-value" id="expired-warranties">0</div>
+                <p class="stat-note">Coverage ended</p>
+              </div>
+              <div class="stat-icon red">◌</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-top">
+              <div>
+                <p class="stat-label">Open Requests</p>
+                <div class="stat-value" id="open-requests">0</div>
+                <p class="stat-note">Awaiting resolution</p>
+              </div>
+              <div class="stat-icon amber">⚙</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="value-card">
+          <div>
+            <div class="label">Total Purchase Value</div>
+            <div class="value" id="purchase-value">₹0.00</div>
+            <div class="note">Based on your submitted invoices</div>
+          </div>
+          <div class="value-badge">Account summary</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Recent purchases</h2>
+            <p class="section-subtitle">Your latest invoices and payment status.</p>
+          </div>
+          <a class="section-link" href="/my-techzone/invoices">View all invoices →</a>
+        </div>
+        <div class="panel">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Invoice</th>
+                  <th>Date</th>
+                  <th>Amount</th>
+                  <th>Outstanding</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="invoice-table">
+                <tr><td colspan="5" class="empty-inline">Loading purchases...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Warranty overview</h2>
+            <p class="section-subtitle">Check the protection status of your registered devices.</p>
+          </div>
+          <a class="section-link" href="/my-techzone/warranty">View warranty details →</a>
+        </div>
+        <div class="warranty-grid" id="warranty-list">
+          <div class="panel"><div class="empty-inline">Loading warranty information...</div></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">My laptops</h2>
+            <p class="section-subtitle">Your registered TechZone devices.</p>
+          </div>
+          <a class="section-link" href="/my-techzone/laptops">View all laptops →</a>
+        </div>
+        <div class="panel">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Serial Number</th>
+                  <th>Purchase Date</th>
+                  <th>Warranty Expiry</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="laptop-table">
+                <tr><td colspan="5" class="empty-inline">Loading laptops...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Recent service requests</h2>
+            <p class="section-subtitle">Track your latest support and service activity.</p>
+          </div>
+          <a class="section-link" href="/my-techzone/requests">View all requests →</a>
+        </div>
+        <div class="panel">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Request ID</th>
+                  <th>Subject</th>
+                  <th>Date</th>
+                  <th>Priority</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="request-table">
+                <tr><td colspan="5" class="empty-inline">Loading requests...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <footer class="portal-footer">
+        <span>© 2026 TechZone. All rights reserved.</span>
+        <span>Powered by TechZone</span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

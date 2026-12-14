@@ -107,8 +107,8 @@ app_license = "mit"
 # To clean up dependencies/integrations with other apps
 # Name of the app being uninstalled is passed as an argument
 
-# before_app_uninstall = "laptop.utils.before_app_uninstall"
-# after_app_uninstall = "laptop.utils.after_app_uninstall"
+# before_app_uninstall = "laptop.uninstall.before_uninstall"
+# after_app_uninstall = "laptop.uninstall.after_app_uninstall"
 
 # Build
 # ------------------
@@ -211,7 +211,7 @@ app_license = "mit"
 
 # Request Events
 # ----------------
-# before_request = ["laptop.utils.before_request"]
+# before_request = ["laptop.techzone_app.customer_dashboard.register_whitelist"]
 # after_request = ["laptop.utils.after_request"]
 
 # Job Events

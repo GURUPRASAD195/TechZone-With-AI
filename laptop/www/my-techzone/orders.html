@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Orders | TechZone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/laptop/css/customer_dashboard.css">
+  <script defer src="/assets/laptop/js/portal_pages.js"></script>
+</head>
+<body data-page="orders">
+  <div class="portal">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">T</div>
+        <div class="brand-text">
+          <h2>TechZone</h2>
+          <small>Customer Portal</small>
+        </div>
+      </div>
+      <p class="menu-label">Customer Menu</p>
+      <nav class="nav-links" aria-label="Customer portal navigation">
+        <a href="/my-techzone" class="nav-link" data-nav="overview"><span class="nav-icon">⌂</span><span>Overview</span></a>
+        <a href="/my-techzone/orders" class="nav-link active" data-nav="orders"><span class="nav-icon">▤</span><span>My Orders</span></a>
+        <a href="/my-techzone/laptops" class="nav-link" data-nav="laptops"><span class="nav-icon">▣</span><span>My Laptops</span></a>
+        <a href="/my-techzone/warranty" class="nav-link" data-nav="warranty"><span class="nav-icon">◈</span><span>Warranty</span></a>
+        <a href="/my-techzone/invoices" class="nav-link" data-nav="invoices"><span class="nav-icon">▧</span><span>My Invoices</span></a>
+        <a href="/my-techzone/requests" class="nav-link" data-nav="requests"><span class="nav-icon">⚙</span><span>Service Requests</span></a>
+        <a href="/my-techzone/profile" class="nav-link" data-nav="profile"><span class="nav-icon">●</span><span>My Profile</span></a>
+        <a href="/my-techzone/settings" class="nav-link" data-nav="settings"><span class="nav-icon">⚒</span><span>Settings</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <strong>TechZone</strong>
+        <span>Quality laptops. Trusted service.</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <span class="page-eyebrow">TechZone Customer Portal</span>
+          <h1 class="page-title">My Orders</h1>
+          <p class="page-subtitle">View your purchase history, order status, and related invoices.</p>
+        </div>
+        <div class="user-chip" aria-label="Signed in customer">
+          <div class="avatar" id="user-avatar">C</div>
+          <div class="user-meta">
+            <strong id="user-name">Loading...</strong>
+            <span id="user-email">Loading...</span>
+          </div>
+        </div>
+      </header>
+
+      <div id="page-content">
+        <div class="panel" aria-busy="true">
+          <div class="panel-body">
+            <div class="skeleton skeleton-line lg" style="width:220px;margin-bottom:18px;"></div>
+            <div class="skeleton skeleton-table-row"></div>
+            <div class="skeleton skeleton-table-row"></div>
+            <div class="skeleton skeleton-table-row"></div>
+            <p class="muted" style="margin:14px 4px 0;font-size:13px;">Loading your information...</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="portal-footer">
+        <span>© 2026 TechZone. All rights reserved.</span>
+        <span>Powered by TechZone</span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
